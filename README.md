@@ -9,6 +9,41 @@ Hey! I'm Max (aka Max Upshur) — a friendly shark from Russia, building apps an
 - [RuStore](https://www.rustore.ru/catalog/developer/2567324f) 📱  
 - [Google Play](https://play.google.com/store/apps/dev?id=8907255934424789335) 📱💡
 
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Personal Portfolio</h3>
+      <p>
+        My personal creative hub where I showcase
+        my applications, game projects, artwork,
+        and other creative work.
+      </p>
+      <p>
+        <a href="https://maxgog.github.io/portfolio/">
+          <img src="https://img.shields.io/badge/Visit_Portfolio-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Visit Portfolio">
+        </a>
+      </p>
+      <sub>Personal website · GitHub Pages</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎭 CharacterBook</h3>
+      <p>
+        A cross-platform application for creating,
+        managing, organising, and sharing characters
+        in tabletop RPGs.
+      </p>
+      <p>
+        <a href="https://github.com/MaxGog/characterbook">
+          <img src="https://img.shields.io/badge/View_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View on GitHub">
+        </a>
+      </p>
+      <sub>Flutter · Dart · GPL-3.0</sub>
+    </td>
+  </tr>
+</table>
+
 ## 🛠️ Tech stack & skills  
 
 ### Languages I "swim" in:  
