@@ -1,0 +1,501 @@
+{
+  "items": [
+    {
+      "id": "characterbook",
+      "name": "CharacterBook",
+      "summary": "Create, organise and export characters for tabletop RPGs and creative projects.",
+      "description": "CharacterBook is a cross-platform character manager for writers, role-players and tabletop RPG players. Build detailed character profiles with ready-made D&D 5e and universal templates, or create your own templates. Organise characters, races and notes with folders and tags, find entries with search, share your work, and export printable PDF sheets or editable DOCX documents. Back up and restore your library locally or through Google Drive. The app is available on Android, Windows and macOS (beta); web and iOS versions are in development.",
+      "features": [
+        "Flexible templates for D&D 5e, universal characters and custom forms",
+        "Folders, tags and search to keep character libraries organised",
+        "Export printable character sheets to PDF and editable documents to DOCX",
+        "Local backups and synchronisation through Google Drive",
+        "Free to use, with no advertising"
+      ],
+      "icon": "assets/images/apps/characterbook/icon.webp",
+      "screenshots": [
+        "assets/images/apps/characterbook/screen-01.webp",
+        "assets/images/apps/characterbook/screen-02.webp",
+        "assets/images/apps/characterbook/screen-03.webp",
+        "assets/images/apps/characterbook/screen-04.webp",
+        "assets/images/apps/characterbook/screen-05.webp"
+      ],
+      "platforms": [
+        "Android",
+        "Windows",
+        "macOS"
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Hive",
+        "Provider",
+        "flutter_bloc"
+      ],
+      "status": "released",
+      "links": {
+        "source": "https://github.com/MaxGog/characterbook",
+        "android": "https://play.google.com/store/apps/details?id=ru.maxgog.listcharacters",
+        "rustore": "https://www.rustore.ru/catalog/app/ru.maxgog.listcharacters",
+        "windows": "https://apps.microsoft.com/detail/9nkv4dbqjw0s",
+        "macos": "https://github.com/MaxGog/characterbook/releases"
+      },
+      "featured": true,
+      "order": 10,
+      "storeOrder": [
+        "android",
+        "rustore",
+        "windows",
+        "macos"
+      ],
+      "category": "Character management",
+      "type": "mobile-app"
+    },
+    {
+      "id": "furwards",
+      "name": "Furwards",
+      "summary": "A community awards platform for seasons, nominations, and voting.",
+      "description": "Furwards (public brand: CLAY AWARDS) is a React + TypeScript static web application backed by Supabase. PostgreSQL is the source of truth for seasons, participants, nominations, votes, permissions, and results. The platform includes a public awards landing page, category browsing, authenticated voting, an admin workspace for managing seasons and nominees, and public result publication.",
+      "features": [
+        "Public awards landing page and category browsing",
+        "Supabase email/password authentication",
+        "One immutable vote per authenticated user per category",
+        "Admin workspace for season and category management",
+        "Public result display only after publication",
+        "Administrative audit trail in admin_audit_log"
+      ],
+      "icon": "assets/images/apps/furwards/icon.webp",
+      "screenshots": [],
+      "platforms": [
+        "Web"
+      ],
+      "technologies": [
+        "React 19",
+        "TypeScript",
+        "React Router",
+        "Vite",
+        "ESLint",
+        "Supabase",
+        "PostgreSQL",
+        "GitHub Pages",
+        "Docker",
+        "Nginx"
+      ],
+      "status": "in-development",
+      "links": {
+        "source": "https://github.com/MaxGog/furwards/",
+        "website": "https://claygay.ru"
+      },
+      "featured": true,
+      "order": 2,
+      "storeOrder": [],
+      "category": "Awards platform",
+      "type": "web-app"
+    },
+    {
+      "id": "deburg-mary-story",
+      "name": "Deburg: Mary's Story",
+      "summary": "A Russian psychological horror visual novel set in the mysterious town of Deburg.",
+      "description": "Deburg: Mary's Story is a Russian horror visual novel set in the universe of Deburg, created by Max Upshur. The story follows Mary, a young graduate of the Institute of Culture, and her friends in a seemingly ordinary provincial town where something feels wrong. Player choices shape the story and can have consequences beyond the immediate scene. The game takes place one year before the events of Deburg 2012 and explores how Mary became the person seen in that story. The story is complete and the game is available on Windows, macOS, Linux, ChromeOS and Android.",
+      "cover": "assets/images/games/deburg-mary-story/cover.webp",
+      "screenshots": [
+        "assets/images/games/deburg-mary-story/screen-01.webp",
+        "assets/images/games/deburg-mary-story/screen-02.webp",
+        "assets/images/games/deburg-mary-story/screen-03.webp",
+        "assets/images/games/deburg-mary-story/screen-04.webp",
+        "assets/images/games/deburg-mary-story/screen-05.webp"
+      ],
+      "genre": [
+        "Horror",
+        "Visual Novel",
+        "Psychological"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "ChromeOS",
+        "Android"
+      ],
+      "engine": "Ren'Py",
+      "status": "released",
+      "links": {
+        "source": "https://github.com/MaxGog/marystory",
+        "itch": "https://maxupshur.itch.io/deburg-mary-story",
+        "android": "https://play.google.com/store/apps/details?id=ru.maxgog.marystoryprebeta",
+        "windows": "https://apps.microsoft.com/detail/9mz34m4bn1ll",
+        "rustore": "https://www.rustore.ru/catalog/app/ru.maxgog.marystory",
+        "gamejolt": "https://gamejolt.com/games/deburg_marystory/831502"
+      },
+      "featured": true,
+      "order": 10,
+      "features": [
+        "A choice-driven story where decisions shape the narrative",
+        "A psychological horror atmosphere in the town of Deburg",
+        "A prequel set one year before Deburg 2012",
+        "A complete story in the Deburg universe"
+      ],
+      "type": "game"
+    },
+    {
+      "id": "pagebook",
+      "name": "PageBook",
+      "summary": "A native Android workspace for notes, tasks, calendar events and reference materials.",
+      "description": "PageBook is a native Android organiser designed to bring notes, tasks and calendar planning together. Write rich-text notes, attach photos and files, turn notes into tasks, plan events, and organise everything with reusable colour tags. A note can have separate adaptations for Telegram, VK, Instagram, X and Mastodon, each with its own text and attachments. The interface adapts to phones, tablets and Chromebooks and follows Material 3 Expressive. The Android app is published on Google Play and remains under active development.",
+      "features": [
+        "Rich-text notes with photos, camera captures and file attachments",
+        "Create tasks from notes, add reminders and keep plans in the calendar",
+        "Prepare separate versions of a note for Telegram, VK, Instagram, X and Mastodon",
+        "Colour tags, emoji picker, filters and adaptive note layouts",
+        "Light and dark themes, Russian and English interface"
+      ],
+      "icon": "assets/images/apps/pagebook/icon.webp",
+      "screenshots": [
+        "assets/images/apps/pagebook/screen-01.webp",
+        "assets/images/apps/pagebook/screen-02.webp",
+        "assets/images/apps/pagebook/screen-03.webp",
+        "assets/images/apps/pagebook/screen-04.webp"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "technologies": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material 3",
+        "Room",
+        "Hilt",
+        "Coroutines",
+        "ML Kit"
+      ],
+      "status": "in-development",
+      "links": {
+        "source": "https://github.com/MaxGog/pagebook-android",
+        "android": "https://play.google.com/store/apps/details?id=ru.maxgog.pageru"
+      },
+      "featured": true,
+      "order": 20,
+      "storeOrder": [
+        "android"
+      ],
+      "category": "Productivity",
+      "type": "utility"
+    },
+    {
+      "id": "psychopunk",
+      "name": "Psychopunk",
+      "summary": "A narrative detective game about investigating a murder by exploring the suspects’ minds. In development.",
+      "description": "Psychopunk is a detective game set around an investigation into the murder of a member of the Circle of Gods. The player takes the role of a robot detective who interviews witnesses and enters suspects’ minds, experiencing their fears, memories and trauma. Platforming levels represent the inner worlds of the characters. The project is being developed by the LumionSoft team using Godot 4.6 and C#.",
+      "cover": "assets/images/games/psychopunk/icon.webp",
+      "screenshots": [
+        "assets/images/games/psychopunk/world.webp",
+        "assets/images/games/psychopunk/character.webp",
+        "assets/images/games/psychopunk/concept.webp",
+        "assets/images/games/psychopunk/development-01.webp",
+        "assets/images/games/psychopunk/development-02.webp",
+        "assets/images/games/psychopunk/development-03.webp"
+      ],
+      "genre": [
+        "Detective",
+        "Narrative",
+        "Platformer"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Xbox Series X/S"
+      ],
+      "engine": "Godot 4.6 / C#",
+      "status": "in-development",
+      "links": {
+        "source": "https://github.com/MaxGog"
+      },
+      "featured": true,
+      "order": 1,
+      "features": [
+        "Investigate a murder by exploring suspects’ minds",
+        "Platforming levels that visualise the characters’ psyches",
+        "A story shaped by the player’s approach"
+      ],
+      "type": "game",
+      "logo": "assets/images/games/psychopunk/logo.webp",
+      "role": "Lead Developer",
+      "collaboration": "Developed in collaboration with the game studio LumionSoft."
+    },
+    {
+      "id": "furrytok",
+      "name": "FurryTOK",
+      "summary": "An Android client for watching cute videos from TikTok and Bluesky in one place.",
+      "description": "FurryTOK is an Android client for watching videos from TikTok and Bluesky. The app is written in Kotlin, uses Jetpack Compose for its interface and Media3 ExoPlayer for playback. It includes a feed with region filters and a Furry Radar, Telegram sign-in, likes, comments, reposts and user profiles, an Online tab with visibility settings, video playback and photo-post viewing, plus link-based downloading and saving videos to the gallery. The project is organised by features inside a single :app Gradle module; network operations go through repositories and ViewModels, and dependencies are created manually in MainActivity via ViewModelProvider.Factory.",
+      "features": [
+        "A feed with region filters and a Furry Radar",
+        "Sign-in through Telegram",
+        "Likes, comments, reposts and user profiles",
+        "An Online tab with visibility settings",
+        "Video playback and photo-post viewing",
+        "Link-based downloading and saving videos to the gallery"
+      ],
+      "icon": "assets/images/apps/furrytok/icon.webp",
+      "screenshots": [],
+      "platforms": [
+        "Android"
+      ],
+      "technologies": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Media3 ExoPlayer",
+        "Gradle",
+        "Android Gradle Plugin",
+        "Android SDK API 35"
+      ],
+      "status": "in-development",
+      "links": {
+        "website": "https://furrytok.duckdns.org"
+      },
+      "featured": true,
+      "order": 10,
+      "storeOrder": [],
+      "category": "Social video client",
+      "role": "Collaborative development",
+      "collaboration": "Developed in collaboration with Scratch_sprite.",
+      "type": "mobile-app"
+    },
+    {
+      "id": "seekfs",
+      "name": "SeekFS",
+      "summary": "A multithreaded command-line utility for searching and analysing large file collections.",
+      "description": "SeekFS is a command-line utility written in modern C++ for advanced file-system search. It can search filenames and file contents with regular expressions, detect duplicate files using a two-stage size and MD5 check, and filter results by file type, size and case sensitivity. Parallel processing, progress reporting and streaming reads are designed to make large scans more efficient. The project uses a modular architecture built around file searching, hash calculation and formatted terminal output.",
+      "features": [
+        "Search files by name or by text inside their contents using regular expressions",
+        "Find duplicate files with a two-stage size and MD5 check",
+        "Run scans in parallel and track progress in the terminal",
+        "Filter results by file type, size and case sensitivity",
+        "Use a modular C++17/20 architecture with CMake"
+      ],
+      "icon": "assets/images/apps/seekfs/icon.webp",
+      "screenshots": [],
+      "platforms": [
+        "macOS"
+      ],
+      "technologies": [
+        "C++17/20",
+        "CMake",
+        "cxxopts",
+        "STL",
+        "std::filesystem",
+        "std::async"
+      ],
+      "links": {
+        "source": "https://github.com/MaxGog/seekfs"
+      },
+      "status": "released",
+      "featured": false,
+      "order": 30,
+      "storeOrder": [],
+      "category": "File system utility",
+      "availabilityNote": "SeekFS is distributed as an open-source command-line project. Visit GitHub for the source code and build instructions.",
+      "type": "utility"
+    },
+    {
+      "id": "choosing-gadgets",
+      "name": "Choosing Gadgets",
+      "summary": "A project for comparing and choosing gadgets.",
+      "description": "Choosing Gadgets is a project for helping users compare devices and make an informed choice. Explore the source code and project details on GitHub.",
+      "features": [],
+      "icon": "assets/images/apps/choosing-gadgets/icon.webp",
+      "screenshots": [
+        "assets/images/apps/choosing-gadgets/screen-01.webp",
+        "assets/images/apps/choosing-gadgets/screen-02.webp",
+        "assets/images/apps/choosing-gadgets/screen-03.webp",
+        "assets/images/apps/choosing-gadgets/screen-04.webp"
+      ],
+      "platforms": [
+        "Windows",
+        "Android"
+      ],
+      "technologies": [],
+      "status": "archived",
+      "links": {
+        "source": "https://github.com/MaxGog/ChoosingGadgets"
+      },
+      "featured": false,
+      "order": 40,
+      "storeOrder": [],
+      "category": "Gadget selection",
+      "type": "utility"
+    },
+    {
+      "id": "deal",
+      "name": "Deal",
+      "summary": "Deal — an application published on RuStore.",
+      "description": "Deal is available through RuStore. Visit its store page for the current description, screenshots and installation.",
+      "features": [],
+      "icon": "assets/images/apps/deal/icon.webp",
+      "screenshots": [
+        "assets/images/apps/deal/screen-01.webp",
+        "assets/images/apps/deal/screen-02.webp",
+        "assets/images/apps/deal/screen-03.webp"
+      ],
+      "platforms": [
+        "Android",
+        "Windows"
+      ],
+      "technologies": [],
+      "status": "archived",
+      "featured": false,
+      "order": 50,
+      "storeOrder": [
+        "rustore"
+      ],
+      "category": "Application",
+      "type": "mobile-app"
+    },
+    {
+      "id": "uds-monitoring-madi",
+      "name": "MADI UDS Monitoring",
+      "summary": "A MADI coursework web app for tracking road-network assets and work.",
+      "description": "A MADI coursework web app for monitoring road-network assets and coordinating tasks, work certificates and roadmaps. Its backend uses FastAPI, Pydantic and SQLAlchemy; the Nuxt 5 frontend is built with Vue 3, TypeScript and Pinia. The project also uses PostgreSQL, Redis, MinIO and Alembic migrations.",
+      "platforms": [
+        "Web"
+      ],
+      "technologies": [
+        "Python 3.12",
+        "FastAPI",
+        "Pydantic",
+        "SQLAlchemy",
+        "Nuxt 5",
+        "Vue 3",
+        "TypeScript",
+        "Pinia",
+        "PostgreSQL",
+        "Redis",
+        "MinIO",
+        "Alembic"
+      ],
+      "status": "archived",
+      "links": {
+        "source": "https://github.com/MaxGog/uds-monitoring-madi"
+      },
+      "featured": false,
+      "order": 60,
+      "category": "University project",
+      "type": "university"
+    },
+    {
+      "id": "parametric-function-app",
+      "name": "Parametric Function App",
+      "summary": "A cross-platform app for calculating and plotting a piecewise parametric function.",
+      "description": "This MADI coursework app tabulates a piecewise parametric function, plots its branches and validates calculation inputs. It is built with C# 12 and .NET MAUI 9, using XAML, MVVM, data binding and a custom graph control. The repository documents Windows and macOS builds.",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "technologies": [
+        "C# 12",
+        ".NET 9",
+        ".NET MAUI 9",
+        "XAML",
+        "MVVM",
+        "Dependency Injection"
+      ],
+      "status": "archived",
+      "links": {
+        "source": "https://github.com/MaxGog/ParametricFunctionApp"
+      },
+      "featured": false,
+      "order": 70,
+      "category": "Mathematics tool",
+      "type": "university"
+    },
+    {
+      "id": "labon-mobile-dev",
+      "name": "MADI Mobile Development Labs",
+      "summary": "MADI lab projects exploring cross-platform mobile development.",
+      "description": "A collection of separate mobile-development labs covering interface layouts, navigation between screens, API requests, local storage and device features. The repository uses C#, .NET MAUI and XAML, with examples of MVVM, dependency injection, HTTP/JSON and SQLite.",
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "technologies": [
+        "C#",
+        ".NET MAUI",
+        "XAML",
+        "MVVM",
+        "SQLite",
+        "HTTP/JSON"
+      ],
+      "status": "archived",
+      "links": {
+        "source": "https://github.com/MaxGog/LabonMobileDev"
+      },
+      "featured": false,
+      "order": 80,
+      "category": "Mobile development coursework",
+      "type": "university"
+    },
+    {
+      "id": "algorithms-and-data-structures",
+      "name": "Algorithms and Data Structures",
+      "summary": "University exercises in sorting algorithms and core data structures",
+      "description": "Coursework implementations include sorting methods, a circular linked list, binary trees and a hash table. The repository contains examples in C++, Python and C#.",
+      "technologies": [
+        "C++",
+        "Python",
+        "C#"
+      ],
+      "status": "archived",
+      "links": {
+        "source": "https://github.com/MaxGog/AlgorithmsAndDataStructures"
+      },
+      "featured": false,
+      "order": 90,
+      "category": "Coursework",
+      "type": "university"
+    },
+    {
+      "id": "introductory-practice",
+      "name": "Introductory Practice",
+      "summary": "A Windows desktop project from MADI introductory practice",
+      "description": "A Windows GUI that brings together practice exercises in C++: menus, text and tables, drawing shapes, sorting, encryption and a parametric-function plot. The repository describes a Visual Studio project using the CLR and .NET Framework.",
+      "platforms": [
+        "Windows"
+      ],
+      "technologies": [
+        "C++",
+        "C",
+        "CLR",
+        ".NET Framework",
+        "Visual Studio"
+      ],
+      "status": "archived",
+      "links": {
+        "source": "https://github.com/MaxGog/IntroductoryPractice"
+      },
+      "featured": false,
+      "order": 100,
+      "category": "University practice",
+      "type": "university"
+    },
+    {
+      "id": "webapp-ai",
+      "name": "AI Website",
+      "summary": "A group Flutter coursework project introducing artificial intelligence.",
+      "description": "A second-year MADI group project from 2024. The README describes an educational information site about AI topics; the repository is a Flutter application written in Dart.",
+      "platforms": [
+        "Web"
+      ],
+      "technologies": [
+        "Flutter",
+        "Dart"
+      ],
+      "status": "archived",
+      "links": {
+        "source": "https://github.com/MaxGog/webapp_ai"
+      },
+      "featured": false,
+      "order": 110,
+      "category": "Group coursework",
+      "type": "university"
+    }
+  ]
+}

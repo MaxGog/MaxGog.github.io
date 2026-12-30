@@ -1,0 +1,5 @@
+{
+  "defaultLocale": "en",
+  "supportedLocales": ["en"],
+  "fallbackLocales": {"en": []}
+}

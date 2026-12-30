@@ -1,0 +1,91 @@
+{
+  "coverImage": "assets/artworks/commissions.webp",
+  "hipolinkUrl": "https://hipolink.net/maxupshur",
+  "services": [
+    {
+      "id": "reference",
+      "title": "Character reference",
+      "price": "2 000 ₽",
+      "url": "https://hipolink.net/maxupshur/services/refcommission",
+      "extras": [
+        {
+          "label": "Additional view",
+          "price": "from $6.39"
+        },
+        {
+          "label": "Other expressions",
+          "price": "from $6.39"
+        },
+        {
+          "label": "Translation into other languages",
+          "price": "from $1.28 / item"
+        }
+      ]
+    },
+    {
+      "id": "sketch",
+      "title": "Sketch commission",
+      "price": "от 500 ₽",
+      "url": "https://hipolink.net/maxupshur/services/sketchcommission",
+      "extras": [
+        {
+          "label": "Additional character",
+          "price": "from $1.28"
+        }
+      ]
+    },
+    {
+      "id": "art",
+      "title": "Artwork commission",
+      "price": "от 1 000 ₽",
+      "url": "https://hipolink.net/maxupshur/services/artcommission",
+      "extras": [
+        {
+          "label": "Additional character",
+          "price": "from $6.39"
+        },
+        {
+          "label": "Rendering",
+          "price": "from $6.39"
+        },
+        {
+          "label": "Detailed background",
+          "price": "from $6.39"
+        },
+        {
+          "label": "Clean lineart",
+          "price": "from $6.39"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "The listed prices are starting prices or base prices shown on the corresponding Hipolink service pages.",
+    "Optional additions are priced separately; the final total depends on the selected options.",
+    "Submitting a request on Hipolink does not require payment at that stage. Confirm the details and final price before work begins."
+  ],
+  "softwareServices": [
+    {
+      "id": "websites",
+      "title": "Website development",
+      "description": "Websites tailored to your needs — from a personal page or portfolio to a website for a project or community.",
+      "features": [
+        "Responsive layouts for desktop and mobile",
+        "Clear structure and intuitive navigation",
+        "Content that is easy to maintain and update"
+      ],
+      "contactUrl": "mailto:max.gog2005@outlook.com"
+    },
+    {
+      "id": "mobile-apps",
+      "title": "Cross-platform mobile apps",
+      "description": "Mobile applications for multiple platforms built from a shared codebase.",
+      "features": [
+        "Apps for iOS and Android",
+        "Interface and user-flow implementation",
+        "A project structure ready for future improvements"
+      ],
+      "contactUrl": "mailto:max.gog2005@outlook.com"
+    }
+  ]
+}
