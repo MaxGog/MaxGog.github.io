@@ -1,0 +1,103 @@
+{
+  "kicker": {
+    "en": "STICKERS",
+    "ru": "СТИКЕРЫ"
+  },
+  "viewerKicker": {
+    "en": "STICKER",
+    "ru": "СТИКЕР"
+  },
+  "title": {
+    "en": "Sticker pack",
+    "ru": "Набор стикеров"
+  },
+  "description": {
+    "en": "Fat Daddy Upshur stickers for Telegram and Discord.",
+    "ru": "Стикеры Fat Daddy Upshur для Telegram и Discord."
+  },
+  "artist": {
+    "name": "Awu",
+    "links": [
+      {
+        "label": "Fur Affinity",
+        "url": "https://www.furaffinity.net/user/awu~"
+      },
+      {
+        "label": "X / Twitter",
+        "url": "https://x.com/awu_orca"
+      }
+    ]
+  },
+  "packs": [
+    {
+      "label": "Telegram",
+      "url": "https://t.me/addstickers/FatDaddyUpshur"
+    },
+    {
+      "label": "Discord",
+      "url": "https://discord.gg/auGUkaB8dC"
+    }
+  ],
+  "items": [
+    {
+      "id": "fine",
+      "image": "assets/stickers/fine.webp",
+      "name": {
+        "en": "Fine",
+        "ru": "Хорошо"
+      },
+      "description": {
+        "en": "Smiling smugly and holding his belly with a heavenly halo above his head.",
+        "ru": "Самодовольно улыбается, держит живот и смотрит с ангельским нимбом над головой."
+      }
+    },
+    {
+      "id": "im-cool",
+      "image": "assets/stickers/im-cool.webp",
+      "name": {
+        "en": "I'm cool",
+        "ru": "Я крутой"
+      },
+      "description": {
+        "en": "Posing proudly with his arms wide and sparkling blue stars around him.",
+        "ru": "Гордо расправляет руки со сверкающими синими звёздами вокруг."
+      }
+    },
+    {
+      "id": "imfull",
+      "image": "assets/stickers/imfull.webp",
+      "name": {
+        "en": "I'm full",
+        "ru": "Я наелся"
+      },
+      "description": {
+        "en": "Stuffed and satisfied, with a hiccup and a few crumbs left behind.",
+        "ru": "Наелся и доволен, но всё ещё икает с остатками крошек."
+      }
+    },
+    {
+      "id": "smile",
+      "image": "assets/stickers/smile.webp",
+      "name": {
+        "en": "Happy smile",
+        "ru": "Довольная улыбка"
+      },
+      "description": {
+        "en": "Opening his giant mouth in a cheerful laugh or a playful roar.",
+        "ru": "Широко раскрывает пасть для весёлого смеха или игривого рыка."
+      }
+    },
+    {
+      "id": "what",
+      "image": "assets/stickers/what.webp",
+      "name": {
+        "en": "What?",
+        "ru": "Что?"
+      },
+      "description": {
+        "en": "Leaning close with a surprised look and a curious thumbs-up.",
+        "ru": "Приближается с удивлённым видом и любопытно показывает большой палец."
+      }
+    }
+  ]
+}

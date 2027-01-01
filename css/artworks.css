@@ -98,6 +98,96 @@
 }
 .fursona-artwork-grid .fursona-artwork-tile:hover .artwork-tile-image { transform: scale(1.05); }
 
+.fursona-stickers {
+  display: grid;
+  gap: 16px;
+}
+.sticker-gallery {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+.sticker-card {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  min-height: 280px;
+  grid-template-rows: minmax(180px, 1fr) auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--uwp-border);
+  background: var(--uwp-panel);
+  color: var(--uwp-text);
+  cursor: zoom-in;
+  text-align: left;
+  transition: border-color var(--uwp-motion-fast), background var(--uwp-motion-fast);
+}
+.sticker-card:hover {
+  border-color: var(--uwp-accent);
+  background: var(--uwp-panel-hover);
+}
+.sticker-card-stage {
+  display: grid;
+  min-height: 180px;
+  place-items: center;
+  overflow: hidden;
+  background:
+    linear-gradient(45deg, rgba(255,255,255,.035) 25%, transparent 25%, transparent 75%, rgba(255,255,255,.035) 75%),
+    linear-gradient(45deg, rgba(255,255,255,.035) 25%, transparent 25%, transparent 75%, rgba(255,255,255,.035) 75%);
+  background-position: 0 0, 8px 8px;
+  background-size: 16px 16px;
+}
+.sticker-card-stage img {
+  width: 92%;
+  height: 92%;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 12px rgba(0,0,0,.22));
+  transition: transform var(--uwp-motion-normal);
+}
+.sticker-card:hover .sticker-card-stage img { transform: scale(1.055) rotate(-1deg); }
+.sticker-card-copy {
+  display: grid;
+  align-content: start;
+  gap: 5px;
+  min-height: 92px;
+  padding: 12px 34px 12px 14px;
+  border-top: 1px solid var(--uwp-border);
+}
+.sticker-card-copy strong { font-size: 14px; font-weight: 600; }
+.sticker-card-copy small {
+  color: var(--uwp-text-secondary);
+  font-size: 11px;
+  line-height: 1.45;
+}
+.sticker-card-open {
+  position: absolute;
+  right: 10px;
+  bottom: 12px;
+  color: var(--uwp-accent);
+  font-size: 15px;
+}
+.sticker-credits {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 16px;
+  border-left: 3px solid var(--uwp-accent);
+  background: var(--uwp-panel);
+}
+.sticker-credits .eyebrow { margin: 0 0 4px; }
+.sticker-credits h3 { margin: 0; font-size: 16px; font-weight: 600; }
+.sticker-credits-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.sticker-credits-links a {
+  display: inline-block;
+  padding: 8px 10px;
+  border: 1px solid var(--uwp-border);
+  color: var(--uwp-accent);
+  font-size: 12px;
+  font-weight: 600;
+}
+.sticker-credits-links a:hover { border-color: var(--uwp-accent); background: var(--uwp-panel-hover); }
+
 .commission-cover {
   position: relative;
   display: flex;
@@ -140,6 +230,7 @@
 
 @media (max-width: 900px) {
   .commission-grid { grid-template-columns: 1fr 1fr; }
+  .sticker-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 900px) { .artwork-live-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: clamp(105px, 17vw, 150px); } }
 @media (max-width: 620px) {
@@ -152,6 +243,11 @@
   .commission-cover { min-height: 220px; padding: 22px; }
   .commission-grid { grid-template-columns: 1fr; }
   .commission-card { padding: 18px; }
+  .sticker-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sticker-card { min-height: 230px; grid-template-rows: minmax(150px, 1fr) auto; }
+  .sticker-card-copy { min-height: 82px; }
+  .sticker-credits { align-items: flex-start; flex-direction: column; }
+  .sticker-credits-links { justify-content: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) {
   .artwork-live-tile, .artwork-tile-image { transition: none; }

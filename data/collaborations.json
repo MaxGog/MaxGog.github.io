@@ -585,6 +585,46 @@
           "title": "Psychopunk — game development collaboration"
         }
       ]
+    },
+    {
+      "id": "awu",
+      "name": "Awu",
+      "avatar": "",
+      "type": {
+        "en": "Sticker artwork",
+        "ru": "Автор стикеров"
+      },
+      "role": {
+        "en": "Created the Fat Daddy Upshur sticker pack.",
+        "ru": "Создал набор стикеров Fat Daddy Upshur."
+      },
+      "collaborations": [
+        {
+          "title": {
+            "en": "Fat Daddy Upshur — sticker pack",
+            "ru": "Fat Daddy Upshur — набор стикеров"
+          },
+          "links": [
+            {
+              "platform": "Telegram",
+              "url": "https://t.me/addstickers/FatDaddyUpshur"
+            },
+            {
+              "platform": "Discord",
+              "url": "https://discord.gg/auGUkaB8dC"
+            },
+            {
+              "platform": "Fur Affinity",
+              "url": "https://www.furaffinity.net/user/awu~"
+            },
+            {
+              "platform": "X / Twitter",
+              "url": "https://x.com/awu_orca"
+            }
+          ]
+        }
+      ],
+      "relationship": "friend"
     }
   ]
 }

@@ -39,6 +39,42 @@ export function initImageViewer() {
     const target = event.target instanceof Element ? event.target : event.target?.parentElement;
     if (!target) return;
 
+    const sticker = target.closest("[data-sticker-viewer]");
+    if (sticker) {
+      const source = sticker.querySelector("img");
+      if (!source) return;
+      event.preventDefault();
+      image.src = source.currentSrc || source.src;
+      image.alt = sticker.dataset.stickerTitle || "Sticker";
+      detailKicker.textContent = sticker.dataset.stickerKicker || "STICKER";
+      detailTitle.textContent = sticker.dataset.stickerTitle || "";
+      detailDescription.textContent = sticker.dataset.stickerDescription || "";
+      detailDescription.hidden = false;
+      detailLinksSection.hidden = false;
+      const linksHeading = detailLinksSection.querySelector("h3");
+      if (linksHeading) linksHeading.textContent = document.documentElement.lang === "ru"
+        ? "Наборы и художник" : "Sticker packs & artist";
+      detailLinks.replaceChildren();
+      let links = [];
+      try { links = JSON.parse(sticker.dataset.stickerLinks || "[]"); } catch { links = []; }
+      links.forEach((link) => {
+        if (!link?.url) return;
+        const li = document.createElement("li");
+        const a = document.createElement("a");
+        a.href = link.url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = link.label || "Open";
+        a.insertAdjacentText("beforeend", " ↗");
+        li.append(a);
+        detailLinks.append(li);
+      });
+      details.hidden = false;
+      dialog.classList.toggle("has-artwork-details", true);
+      if (!dialog.open) dialog.showModal();
+      return;
+    }
+
     const artwork = target.closest("[data-artwork-viewer]");
     if (artwork) {
       const source = artwork.querySelector(".artwork-tile-image");

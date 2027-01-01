@@ -8,13 +8,15 @@ const currentLanguage = () => document.documentElement.lang === "ru" ? "ru" : "e
 export async function initFursonaPage(root = "./", { signal } = {}) {
   const grid = document.querySelector("[data-fursona-tiles]");
   const artworkGrid = document.querySelector("[data-fursona-artwork-tiles]");
+  const stickerGrid = document.querySelector("[data-fursona-stickers]");
 
-  if (!grid && !artworkGrid) return;
+  if (!grid && !artworkGrid && !stickerGrid) return;
 
   try {
-    const [liveTiles, artworkData] = await Promise.all([
+    const [liveTiles, artworkData, stickerData] = await Promise.all([
       grid ? fetchJSON(`${root}data/photos.json`, { signal }) : Promise.resolve({ images: [] }),
-      artworkGrid ? fetchJSON(`${root}data/fursona-artworks.json`, { signal }) : Promise.resolve({ items: [] })
+      artworkGrid ? fetchJSON(`${root}data/fursona-artworks.json`, { signal }) : Promise.resolve({ items: [] }),
+      stickerGrid ? fetchJSON(`${root}data/fursona-stickers.json`, { signal }) : Promise.resolve({ items: [] })
     ]);
     if (signal?.aborted) return;
 
@@ -53,6 +55,61 @@ export async function initFursonaPage(root = "./", { signal } = {}) {
           image.addEventListener("load", updateFormat, { once: true });
           if (image.complete) updateFormat();
         });
+      }
+    }
+
+    if (stickerGrid) {
+      const items = (stickerData.items || []).filter((item) => item.image);
+      if (!items.length) {
+        stickerGrid.innerHTML = '<p class="empty-state">No stickers have been added yet.</p>';
+      } else {
+        const renderStickers = () => {
+          const language = currentLanguage();
+          const fallbackLocales = window.siteLocalization?.fallbackLocales || ["en"];
+          const dictionary = window.siteLocalization?.dictionary?.fursona || {};
+          const section = stickerGrid.closest(".fursona-stickers-section");
+          const titleElement = section?.querySelector("[data-i18n='fursona.stickersTitle']");
+          const noteElement = section?.querySelector("[data-i18n='fursona.stickersLead']");
+          if (titleElement) titleElement.textContent = localized(stickerData.title, language, dictionary.stickersTitle || "", fallbackLocales);
+          if (noteElement) noteElement.textContent = localized(stickerData.description, language, dictionary.stickersLead || "", fallbackLocales);
+          const packLinks = (stickerData.packs || []).map((pack) =>
+            `<a href="${escapeHTML(pack.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(pack.label)} <span aria-hidden="true">↗</span></a>`
+          ).join("");
+          const artistLinks = (stickerData.artist?.links || []).map((link) =>
+            `<a href="${escapeHTML(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(link.label)} <span aria-hidden="true">↗</span></a>`
+          ).join("");
+          stickerGrid.innerHTML = `
+            <div class="sticker-gallery">
+              ${items.map((item) => {
+                const name = localized(item.name, language, item.id, fallbackLocales);
+                const description = localized(item.description, language, "", fallbackLocales);
+                const imageUrl = assetUrl(root, item.image);
+                const links = JSON.stringify([
+                  ...(stickerData.packs || []),
+                  ...(stickerData.artist?.links || [])
+                ]);
+                return `<button class="sticker-card" type="button" data-sticker-viewer
+                  data-sticker-title="${escapeHTML(name)}"
+                  data-sticker-description="${escapeHTML(description)}"
+                  data-sticker-kicker="${escapeHTML(localized(stickerData.viewerKicker, language, "Sticker", fallbackLocales))}"
+                  data-sticker-links="${escapeHTML(links)}"
+                  aria-label="${escapeHTML(name)}">
+                  <span class="sticker-card-stage"><img src="${escapeHTML(imageUrl)}" alt="${escapeHTML(name)}" loading="lazy"></span>
+                  <span class="sticker-card-copy"><strong>${escapeHTML(name)}</strong><small>${escapeHTML(description)}</small></span>
+                  <span class="sticker-card-open" aria-hidden="true">↗</span>
+                </button>`;
+              }).join("")}
+            </div>
+            <aside class="sticker-credits" aria-label="${escapeHTML(dictionary.artist || "Artist")}">
+              <div><p class="eyebrow">${escapeHTML(dictionary.artist || "Artist")}</p><h3>${escapeHTML(stickerData.artist?.name || "")}</h3></div>
+              <nav class="sticker-credits-links" aria-label="${escapeHTML(dictionary.getStickerPack || "Get sticker pack")}">
+                ${packLinks}${artistLinks}
+              </nav>
+            </aside>
+          `;
+        };
+        renderStickers();
+        document.addEventListener("languagechange", renderStickers, signal ? { signal } : undefined);
       }
     }
   } catch (error) {
