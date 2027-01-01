@@ -2,8 +2,8 @@
 
 A bilingual personal portfolio and creative hub for Max Upshur. The site brings together artwork, software projects, games and social links in a responsive interface inspired by Windows 10 UWP / Modern UI (2015–2016).
 
-**Live site:** https://maxgog.github.io/portfolio/  
-**Repository:** https://github.com/MaxGog/portfolio  
+**Live site:** https://maxgog.github.io/MaxGog/
+**Repository:** https://github.com/MaxGog/MaxGog
 **Status:** actively maintained static website
 
 ## What the site contains
@@ -27,7 +27,7 @@ The About content is part of the home page; there is no separate `about.html` ro
 - Dependency-free static site with lightweight SPA navigation; real HTML routes remain available for direct visits and refreshes.
 - JSON-driven application, game, social and live-tile content.
 - Shared HTML fragments for the header, Navigation View and footer.
-- English-only interface and English-only JSON content, kept simple until multilingual support is intentionally introduced.
+- English and Russian interface dictionaries, with registry-based fallback for future locales.
 - GitHub Pages project-site hosting through GitHub Actions.
 
 ## Repository structure
@@ -103,7 +103,7 @@ Open <http://localhost:8000/>.
 - **Fursona:** edit `data/fursona.json` for the character name, description, portrait and reference-sheet image.
 - **Orders:** edit `data/commissions.json` for art commission details and the `softwareServices` array for website and mobile-app services.
 - **Collaborations:** edit `data/collaborations.json`; each person can have an `avatar` path and one or more collaboration entries with platform links.
-- **Interface text:** update `data/localization/en.json`. The site currently ships English only; content JSON values should remain plain English strings.
+- **Interface text:** update `data/localization/en.json` and `data/localization/ru.json`; register future locales in `data/localization/locales.json`. Translatable content can use locale objects such as `{ "en": "...", "ru": "..." }`.
 - **Shared layout:** edit `components/header.html`, `components/navigation.html` or `components/footer.html` once. Do not duplicate these fragments in individual pages.
 - **Reusable UI:** use `js/ui-components.js` for shared visual fragments and `js/live-tile.js` for the interactive LiveTile. Keep page orchestration in `js/content-renderer.js` and artwork-specific rendering in `js/artworks.js`.
 - **Data loading:** use `fetchJSON()` from `js/data.js` so content requests share error and cancellation behavior.
@@ -128,7 +128,7 @@ The repository currently contains a GNU GPL v3 license file. Review its scope be
 
 ## Client-side navigation
 
-The site uses a lightweight, dependency-free SPA router. Navigation fetches the destination HTML and replaces only `#main-content`; the sidebar, header, command bar container and footer remain mounted. The real catalogue and detail documents are `pages/projects.html` and `pages/project-details.html`; application/game navigation entries are virtual aliases resolved by the router and are not separate HTML files. Route titles and interface text use the enabled locale dictionary (English only for now). See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the routing and page lifecycle contract.
+The site uses a lightweight, dependency-free SPA router. Navigation fetches the destination HTML and replaces only `#main-content`; the sidebar, header, command bar container and footer remain mounted. The real catalogue and detail documents are `pages/projects.html` and `pages/project-details.html`; application/game navigation entries are virtual aliases resolved by the router and are not separate HTML files. Route titles and interface text use the active locale dictionary. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the routing and page lifecycle contract.
 
 ### Validate the project
 

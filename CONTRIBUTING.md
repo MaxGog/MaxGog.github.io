@@ -14,7 +14,7 @@ This is a personal portfolio repository. Contributions should preserve its visua
 - Keep changes focused.
 - Do not add a framework or dependency without discussing the reason.
 - Keep catalogue content in JSON.
-- Keep English and Russian UI translations synchronized.
+- Keep all enabled UI locales synchronized.
 - Do not add unlicensed assets or artwork.
 - Do not commit secrets, local environment files or personal data.
 - Update documentation when changing a contract or repository workflow.

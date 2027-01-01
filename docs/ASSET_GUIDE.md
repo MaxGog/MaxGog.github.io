@@ -94,4 +94,4 @@ Each game needs one cover image. Add gameplay screenshots to its detail page. Do
 - Compress images and avoid unnecessarily large originals.
 - Check that each JSON image path matches the real filename and letter casing.
 - Add meaningful alt text when adding image markup.
-- Check image loading under the GitHub Pages `/portfolio/` path.
+- Check image loading under the GitHub Pages `/MaxGog/` path.

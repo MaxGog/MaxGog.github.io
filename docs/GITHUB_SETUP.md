@@ -4,9 +4,9 @@
 
 This repository is a dependency-free static site hosted as a GitHub Pages project site:
 
-- **Repository:** `MaxGog/portfolio`
+- **Repository:** `MaxGog/MaxGog`
 - **Production branch:** `main`
-- **Published URL:** <https://maxgog.github.io/portfolio/>
+- **Published URL:** <https://maxgog.github.io/>
 - **Build output:** repository root
 - **Workflow:** `.github/workflows/pages.yml`
 
@@ -25,7 +25,7 @@ Do not also configure branch-based deployment; the repository uses one workflow-
 
 ## Project-site path requirements
 
-The production URL contains the `/portfolio/` prefix. Keep URLs relative or resolve them through the site's normalized base path; do not introduce root-absolute asset paths such as `/assets/...`.
+The production URL contains the `/MaxGog/` prefix. Keep URLs relative or resolve them through the site's normalized base path; do not introduce root-absolute asset paths such as `/assets/...`.
 
 After deployment, verify:
 

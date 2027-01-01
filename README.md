@@ -21,7 +21,7 @@ Hey! I'm Max (aka Max Upshur) — a friendly shark from Russia, building apps an
         and other creative work.
       </p>
       <p>
-        <a href="https://maxgog.github.io/portfolio/">
+        <a href="https://maxgog.github.io/">
           <img src="https://img.shields.io/badge/Visit_Portfolio-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Visit Portfolio">
         </a>
       </p>

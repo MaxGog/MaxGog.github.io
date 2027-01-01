@@ -64,7 +64,7 @@ Then open `http://localhost:8000/`.
 - Test catalogue loading, unknown IDs and empty states.
 - Check all external links.
 - Check browser console for errors.
-- Verify relative paths under `/portfolio/`.
+- Verify relative paths under `/MaxGog/`.
 - Confirm there are no accidental secrets, private files or unlicensed assets.
 
 ## 8. Commit style
@@ -154,4 +154,4 @@ git diff --stat
 git diff
 ```
 
-Then serve the site locally with `python3 -m http.server 8000` and check all routes, shared fragments, catalogue detail links, English-only rendering, live tiles and browser-console errors. The GitHub Actions Pages workflow runs `npm run check` before publishing pushes to `main`.
+Then serve the site locally with `python3 -m http.server 8000` and check all routes, shared fragments, catalogue detail links, English and Russian rendering, live tiles and browser-console errors. The GitHub Actions Pages workflow runs `npm run check` before publishing pushes to `main`.

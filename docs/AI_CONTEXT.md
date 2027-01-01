@@ -6,11 +6,11 @@ Use this document as the canonical context when asking an AI assistant to work o
 
 - Product name: **Max Upshur**
 - Descriptor: **Personal Portfolio & Creative Space**
-- Repository: `portfolio`
+- Repository: `MaxGog/MaxGog`
 - Hosting: GitHub Pages project site
-- Expected URL: `https://maxgog.github.io/portfolio/`
+- Expected URL: `https://maxgog.github.io/`
 - Architecture: dependency-free static website with a lightweight client-side SPA router and directly addressable HTML routes
-- Languages: English only (additional locales can be enabled later)
+- Languages: English and Russian, with a registry-based locale and fallback model for adding more languages
 - Visual direction: Microsoft Modern UI / Windows 10 (2015), interpreted as a modern responsive website
 
 ## Purpose
@@ -32,7 +32,7 @@ The site contains:
 - GitHub Pages must be able to host the result as static files.
 - Catalogue content and translations belong in JSON.
 - Keep the project modular but avoid unnecessary file fragmentation.
-- Use relative paths compatible with the `/portfolio/` project-site prefix.
+- Use relative paths compatible with the `/MaxGog/` project-site prefix.
 - Do not assume deployment at the domain root.
 - Do not invent social URLs, project links, release statuses or product details.
 
