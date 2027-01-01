@@ -39,6 +39,16 @@
   padding: 36px 40px; overflow: hidden;
   background: var(--uwp-panel); border-left: 4px solid var(--uwp-accent);
 }
+[data-page="home"] .hero-section {
+  background:
+    linear-gradient(90deg, rgba(27, 27, 27, .92) 0%, rgba(27, 27, 27, .72) 55%, rgba(27, 27, 27, .28) 100%),
+    url("../assets/background.webp") center 35% / cover no-repeat;
+}
+[data-theme="light"] [data-page="home"] .hero-section {
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, .94) 0%, rgba(255, 255, 255, .78) 55%, rgba(255, 255, 255, .38) 100%),
+    url("../assets/background.webp") center 35% / cover no-repeat;
+}
 .hero-copy { position: relative; z-index: 2; max-width: 690px; }
 .hero-copy h1 { margin-bottom: 16px; font-size: clamp(38px, 5vw, 58px); font-weight: 300; }
 .about-name-wrap { position: relative; display: inline-block; }

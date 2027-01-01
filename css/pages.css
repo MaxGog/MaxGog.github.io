@@ -2,6 +2,48 @@
 [data-page="home"] .page-content { padding-top: 32px; }
 [data-page="home"] .hero-section { margin-bottom: 0; }
 [data-page="home"] .section-block:first-of-type { margin-top: 40px; }
+[data-page="fursona"] .page-intro {
+  position: relative;
+  min-height: 280px;
+  margin: -32px clamp(-56px, -4vw, -24px) 32px;
+  padding: 64px clamp(24px, 4vw, 56px) 48px;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--uwp-workspace);
+}
+[data-page="fursona"] .page-intro::before {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background: url("../assets/background.webp") center 22% / cover no-repeat;
+  content: "";
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 35%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 35%, transparent 100%);
+  animation: fursona-background-breathe 10s ease-in-out infinite alternate;
+}
+[data-page="fursona"] .page-intro::after {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(27, 27, 27, .08), var(--uwp-workspace));
+  content: "";
+  pointer-events: none;
+}
+[data-theme="light"] [data-page="fursona"] .page-intro::after {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .08), var(--uwp-workspace));
+}
+[data-page="fursona"] .page-intro > * {
+  position: relative;
+  z-index: 2;
+  max-width: 760px;
+}
+@keyframes fursona-background-breathe {
+  from { opacity: .72; transform: scale(1); }
+  to { opacity: 1; transform: scale(1.025); }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-page="fursona"] .page-intro::before { animation: none; }
+}
 [data-page="artworks"] .page-intro { max-width: 760px; }
 [data-page="apps"] .page-intro,
 [data-page="games"] .page-intro { max-width: 800px; }
