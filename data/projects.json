@@ -2,8 +2,14 @@
   "items": [
     {
       "id": "characterbook",
-      "name": "CharacterBook",
-      "summary": "Create, organise and export characters for tabletop RPGs and creative projects.",
+      "name": {
+        "en": "CharacterBook",
+        "ru": "CharacterBook"
+      },
+      "summary": {
+        "en": "Create, organise and export characters for tabletop RPGs and creative projects.",
+        "ru": "Создавайте, организуйте и экспортируйте персонажей для настольных ролевых игр и творческих проектов."
+      },
       "description": "CharacterBook is a cross-platform character manager for writers, role-players and tabletop RPG players. Build detailed character profiles with ready-made D&D 5e and universal templates, or create your own templates. Organise characters, races and notes with folders and tags, find entries with search, share your work, and export printable PDF sheets or editable DOCX documents. Back up and restore your library locally or through Google Drive. The app is available on Android, Windows and macOS (beta); web and iOS versions are in development.",
       "features": [
         "Flexible templates for D&D 5e, universal characters and custom forms",
@@ -64,7 +70,8 @@
         "Public result display only after publication",
         "Administrative audit trail in admin_audit_log"
       ],
-      "icon": "assets/images/apps/furwards/icon.webp",
+      "icon": "assets/images/sites/furwards/icon.webp",
+      "icon": "assets/images/sites/furwards/icon.webp",
       "screenshots": [],
       "platforms": [
         "Web"

@@ -9,6 +9,9 @@
     "primaryNavigation": "Primary navigation",
     "languageSelection": "Language selection",
     "closePane": "Close navigation pane",
+    "openNavigation": "Open navigation pane",
+    "expandNavigation": "Expand navigation pane",
+    "collapseNavigation": "Collapse navigation pane",
     "fursona": "My fursona",
     "orders": "Orders",
     "collaborations": "Collaborations",
@@ -146,7 +149,12 @@
     "artworksTitle": "My artwork",
     "photosKicker": "IN REAL LIFE",
     "photosTitle": "The fursuit in real life",
-    "photosLead": "A few moments and photos featuring my fursuit."
+    "photosLead": "A few moments and photos featuring my fursuit.",
+    "stickersKicker": "STICKERS",
+    "stickersTitle": "My sticker packs",
+    "stickersLead": "View and use the Fat Daddy Upshur stickers.",
+    "artist": "Artist",
+    "getStickerPack": "Get sticker pack"
   },
   "orders": {
     "kicker": "WORK WITH ME",
@@ -169,5 +177,41 @@
     "title": "Projects",
     "lead": "Apps, games, utilities, and university projects I've worked on.",
     "searchPlaceholder": "Search projects..."
+  },
+  "projectTypes": {
+    "game": "Game",
+    "university": "University project",
+    "utility": "Utility",
+    "webApp": "Web application",
+    "mobileApp": "Mobile application"
+  },
+  "pivots": {
+    "allProjects": "All projects",
+    "mobileApps": "Mobile apps",
+    "webApps": "Web apps",
+    "utilities": "Utilities",
+    "universityProjects": "University projects",
+    "games": "Games",
+    "all": "All",
+    "released": "Released",
+    "inDevelopment": "In development",
+    "prototype": "Prototype",
+    "archived": "Archived",
+    "platforms": "Platforms",
+    "examples": "Examples",
+    "commissions": "Commissions"
+  },
+  "commands": {
+    "search": "Search",
+    "viewGrid": "Grid view",
+    "viewList": "List view",
+    "socials": "Social networks",
+    "projects": "Projects",
+    "back": "Back",
+    "top": "Back to top",
+    "openDA": "DeviantArt",
+    "openFA": "Fur Affinity",
+    "openAS": "ArtStation",
+    "commands": "Page commands"
   }
 }

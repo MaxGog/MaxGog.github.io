@@ -8,7 +8,24 @@ This document describes the JSON structures currently used by the website. Catal
 - Use valid JSON (double quotes, no comments, no trailing commas).
 - Use relative asset paths, not machine-specific filesystem paths.
 - Do not put HTML markup inside descriptions.
-- Keep descriptions concise; detail pages can show longer localized text. Project records share one `items` array in `data/projects.json` and are distinguished by `type`: `mobile-app`, `game`, `utility` or `university`. Application/utility records commonly use `icon`, `category`, `technologies` and `storeOrder`; game records use `cover`, `genre` and `engine`; university records can use `platforms` and `technologies` with a GitHub `source` link. The shared catalogue and detail templates render the relevant fields based on project type.
+- Keep descriptions concise; detail pages can show longer localized text. Project records share one `items` array in `data/projects.json` and are distinguished by `type`: `mobile-app`, `web-app`, `game`, `utility` or `university`. Application/utility records commonly use `icon`, `category`, `technologies` and `storeOrder`; web applications can use the same application fields without an icon; game records use `cover`, `genre` and `engine`; university records can use `platforms` and `technologies` with a GitHub `source` link. The shared catalogue and detail templates render the relevant fields based on project type.
+
+## Localization model
+
+- Interface strings belong in `data/localization/<locale>.json`.
+- Register locales in `data/localization/locales.json` and add one fallback chain per locale.
+- Text in content JSON can be a plain string or a locale object:
+  ```json
+  {
+    "name": { "en": "CharacterBook", "ru": "CharacterBook" },
+    "summary": {
+      "en": "Manage characters for tabletop RPGs.",
+      "ru": "Управляйте персонажами настольных ролевых игр."
+    }
+  }
+  ```
+- Runtime code must use `localized(value, locale, fallback, fallbackLocales)`; never add locale branches in templates or data renderers.
+- Add the locale to `supportedLocales` and keep dictionary keys synchronized. `npm run check` verifies both.
 - A missing optional link should be omitted or set to an empty string consistently. External links must use `https://` or `http://`; software-service `contactUrl` may use `mailto:`.
 
 ## 2. Applications and utilities: `data/projects.json`
@@ -158,9 +175,11 @@ The home page's animated photo tiles are configured by a simple image-path list:
 
 Paths are relative to the repository root. Add or remove entries in this array to change the pool of images used by the tiles. The browser shuffles the available paths on page load and fills the eight tile faces, reusing images only when the list contains fewer than eight unique paths. Keep filenames and letter casing identical to the actual files.
 
-## 6. English-only content
+## 6. Localized content
 
-All content JSON files store English strings directly. Do not wrap values in locale-keyed objects such as `{ "en": "...", "ru": "..." }`. Shared interface labels and page titles live in `data/localization/en.json`; this file is the only active dictionary. `data/localization/locales.json` records the current single supported locale (`en`) for validation and future planning, but the site does not negotiate browser languages or switch locales.
+Interface labels live in `data/localization/<locale>.json`. Content fields may remain plain strings or use locale objects such as `{ "en": "...", "ru": "..." }`. Shared components resolve these objects with `localized(value, locale, fallback, fallbackLocales)`; data renderers must not implement locale-specific branches.
+
+When adding a locale, register it in `data/localization/locales.json`, add its dictionary and add any locale-specific content where translated text is available. Keep dictionaries key-compatible; the validator checks missing and unexpected keys.
 
 ## 7. Validation
 

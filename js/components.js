@@ -10,9 +10,18 @@ export function escapeHTML(value = "") {
   })[character]);
 }
 
-/** Return the English content value. Locale objects are intentionally unsupported. */
-export function localized(value, _locale = "en", fallback = "") {
-  return typeof value === "string" ? value : fallback;
+/** Resolve a localized value from a string or an { en, ru, ... } locale object. */
+export function localized(value, locale = "en", fallback = "", fallbackLocales = []) {
+  if (typeof value === "string") return value;
+  if (Array.isArray(value)) return value;
+  if (!value || typeof value !== "object") return fallback;
+  const candidates = [locale, ...fallbackLocales, "en"];
+  for (const candidate of candidates) {
+    if (typeof value[candidate] === "string" || Array.isArray(value[candidate])) {
+      return value[candidate];
+    }
+  }
+  return fallback;
 }
 
 

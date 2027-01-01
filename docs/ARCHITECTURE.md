@@ -68,7 +68,9 @@ The same applies to `css/media-viewer.css`: the viewer dialog lives in the persi
 
 ## Language strategy
 
-The published site is English-only. `data/localization/en.json` is the single source for shared interface strings and page titles; `js/localization.js` loads that dictionary and pins the document language to `en`. There is no browser-language negotiation, language switcher, Russian dictionary, or locale fallback at runtime. Content JSON files store plain English strings rather than locale-keyed objects. When multilingual support is introduced later, add an explicit locale layer and migrate the content model deliberately instead of keeping inactive translation branches in the current implementation.
+The published site supports English and Russian. Shared interface strings live in `data/localization/en.json` and `data/localization/ru.json`; locale registration and fallback chains live in `data/localization/locales.json`.
+
+`js/localization.js` resolves the active locale from the `lang` query parameter, browser storage and the default locale. It updates `document.documentElement.lang`, localized DOM attributes and dispatches `languagechange` for dynamic modules. `js/components.js` resolves content JSON values that are plain strings or locale objects. Unsupported locale keys fall back in the order declared for the active locale, then English.
 
 
 ## Shared project-detail components

@@ -1,9 +1,5 @@
-const TEXT = {
-  en: { all: "All", released: "Released", development: "In development", prototype: "Prototype", archived: "Archived", deviantart: "DeviantArt", furAffinity: "Fur Affinity", artworksAll: "Platforms", artworksExamples: "Examples", artworksCommissions: "Commissions" },
-  ru: { all: "Все", released: "Выпущено", development: "В разработке", prototype: "Прототипы", archived: "Архив", deviantart: "DeviantArt", furAffinity: "Fur Affinity", artworksAll: "Площадки", artworksExamples: "Примеры работ", artworksCommissions: "Комиссии" }
-};
 const STATUS_ORDER = ["released", "in-development", "prototype", "archived"];
-const language = () => document.documentElement.lang === "ru" ? "ru" : "en";
+const dictionary = () => window.siteLocalization?.dictionary || {};
 
 function createTab(label, value, selected = false) {
   const node = document.createElement("button");
@@ -48,10 +44,13 @@ function initStatusPivot(container, kind, signal) {
   const catalog = document.querySelector(`[data-catalog="${kind}"]`);
   let selectedValue = "all";
   const render = () => {
-    const t = TEXT[language()];
-    const items = [createTab(t.all, "all", selectedValue === "all")];
+    const pivots = dictionary().pivots || {};
+    const items = [createTab(pivots.all || "All", "all", selectedValue === "all")];
     STATUS_ORDER.forEach((status) => {
-      const label = status === "in-development" ? t.development : t[status];
+      const label = status === "in-development" ? (pivots.inDevelopment || "In development")
+        : status === "prototype" ? (pivots.prototype || "Prototype")
+          : status === "archived" ? (pivots.archived || "Archived")
+            : (pivots.released || "Released");
       items.push(createTab(label, status, selectedValue === status));
     });
     container.replaceChildren(...items);
@@ -77,11 +76,11 @@ function initArtworkPivot(container, signal) {
     });
   };
   const render = () => {
-    const t = TEXT[language()];
+    const pivots = dictionary().pivots || {};
     container.replaceChildren(
-      createTab(t.artworksAll, "platforms", selectedValue === "platforms"),
-      createTab(t.artworksExamples, "examples", selectedValue === "examples"),
-      createTab(t.artworksCommissions, "commissions", selectedValue === "commissions")
+      createTab(pivots.platforms || "Platforms", "platforms", selectedValue === "platforms"),
+      createTab(pivots.examples || "Examples", "examples", selectedValue === "examples"),
+      createTab(pivots.commissions || "Commissions", "commissions", selectedValue === "commissions")
     );
     applyPanelState();
   };
@@ -98,10 +97,17 @@ function initArtworkPivot(container, signal) {
 function initProjectPivot(container, signal) {
   const catalog = document.querySelector('[data-catalog="projects"]');
   let selectedValue = "all";
-  const labels = { en: { all: "All projects", "mobile-app": "Mobile apps", utility: "Utilities", university: "University projects", game: "Games" }, ru: { all: "Все проекты", "mobile-app": "Мобильные приложения", utility: "Утилиты", university: "Учебные проекты", game: "Игры" } };
   const render = () => {
-    const t = labels[language()];
-    container.replaceChildren(...["all", "mobile-app", "utility", "university", "game"].map((type) => createTab(t[type], type, selectedValue === type)));
+    const pivots = dictionary().pivots || {};
+    const labels = {
+      all: pivots.allProjects || "All projects",
+      "mobile-app": pivots.mobileApps || "Mobile apps",
+      "web-app": pivots.webApps || "Web apps",
+      utility: pivots.utilities || "Utilities",
+      university: pivots.universityProjects || "University projects",
+      game: pivots.games || "Games"
+    };
+    container.replaceChildren(...["all", "mobile-app", "web-app", "utility", "university", "game"].map((type) => createTab(labels[type], type, selectedValue === type)));
   };
   const apply = (value) => {
     selectedValue = value;

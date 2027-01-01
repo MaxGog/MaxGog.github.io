@@ -29,12 +29,19 @@ export function initNavigation() {
   const isMobile = () => MOBILE_QUERY.matches;
   const setButtonState = (expanded) => {
     toggle.setAttribute("aria-expanded", String(expanded));
-    const labels = document.documentElement.lang === "ru"
+    const labels = window.siteLocalization?.dictionary?.navigation;
+    const fallback = document.documentElement.lang === "ru"
       ? { open: "Открыть панель навигации", close: "Закрыть панель навигации", expand: "Развернуть панель навигации", collapse: "Свернуть панель навигации" }
       : { open: "Open navigation pane", close: "Close navigation pane", expand: "Expand navigation pane", collapse: "Collapse navigation pane" };
+    const resolved = {
+      open: labels?.openNavigation || fallback.open,
+      close: labels?.closePane || fallback.close,
+      expand: labels?.expandNavigation || fallback.expand,
+      collapse: labels?.collapseNavigation || fallback.collapse
+    };
     toggle.setAttribute("aria-label", isMobile()
-      ? (expanded ? labels.close : labels.open)
-      : (compact ? labels.expand : labels.collapse));
+      ? (expanded ? resolved.close : resolved.open)
+      : (compact ? resolved.expand : resolved.collapse));
     toggle.title = toggle.getAttribute("aria-label");
   };
 

@@ -77,6 +77,7 @@ try {
     sprite.setAttribute("aria-hidden", String(expanded));
   });
   localization = await initLocalization(root);
+  window.siteLocalization = localization;
 
   const router = createRouter({ root, onRoute: renderPage });
   window.siteRouter = router;

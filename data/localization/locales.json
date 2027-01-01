@@ -1,5 +1,8 @@
 {
   "defaultLocale": "en",
-  "supportedLocales": ["en"],
-  "fallbackLocales": {"en": []}
+  "supportedLocales": ["en", "ru"],
+  "fallbackLocales": {
+    "en": [],
+    "ru": ["en"]
+  }
 }
